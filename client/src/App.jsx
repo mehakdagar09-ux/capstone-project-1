@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://capstone-project-1-s62p.onrender.com/api';
 const readUser = () => { try { return JSON.parse(localStorage.getItem('user')); } catch { return null; } };
 async function request(path, options = {}) {
   const token = localStorage.getItem('token');
